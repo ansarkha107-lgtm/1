@@ -1,0 +1,8 @@
+{
+  "name": "Remix 8BP Mirror Studio",
+  "description": "Interactive 8-Ball Pool mirror shot geometry simulator, bank and kick ray-tracer, and exportable calculation code workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
